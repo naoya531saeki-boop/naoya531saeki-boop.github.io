@@ -18,21 +18,22 @@
 <meta property="og:title" content="株式会社粋（SUI）| 動画制作・WEB・アプリ開発">
 <meta property="og:description" content="動画制作・YouTube編集・WEB制作をワンストップで。累計1,000本以上の実績。ショート動画¥10,000〜。無料相談受付中。">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://sui-creative.com">
+<meta property="og:url" content="https://naoya531saeki-boop.github.io/">
 <meta property="og:site_name" content="株式会社粋（SUI）">
 <meta property="og:locale" content="ja_JP">
 <!-- ⚠️ og:imageが未設定です。1200x630pxのロゴ/ブランド画像を用意してこの下に
-     <meta property="og:image" content="https://sui-creative.com/images/og-image.jpg">
+     <meta property="og:image" content="https://naoya531saeki-boop.github.io/images/og-image.jpg">
      を追加すると、LINE・X・Facebookでシェアされた時にカード画像が表示されます -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="株式会社粋（SUI）| 動画制作・WEB・アプリ開発">
 <meta name="twitter:description" content="動画制作・YouTube編集・WEB制作をワンストップで。累計1,000本以上の実績。無料相談受付中。">
-<link rel="canonical" href="https://sui-creative.com">
+<link rel="canonical" href="https://naoya531saeki-boop.github.io/">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=Noto+Sans+JP:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
 <style>
 :root {
   --gold:#C9A84C; --gold2:#F0C96A; --black:#0D0D0D;
   --white:#FFFFFF; --light-border:rgba(201,168,76,0.18);
+  --num-font:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif; /* 金額・数字はすべてこの書体で統一 */
 }
 *{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;}
@@ -90,8 +91,8 @@ h1.hero-title em{color:var(--gold);font-style:normal;}
 @keyframes fadeLeft{from{opacity:0;transform:translate(30px,-50%)}to{opacity:1;transform:translate(0,-50%)}}
 .kpi{background:rgba(255,255,255,0.025);border:1px solid var(--light-border);padding:22px 28px;text-align:center;min-width:155px;transition:border-color 0.3s;}
 .kpi:hover{border-color:var(--gold);}
-.kpi-num{font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:600;color:var(--gold);line-height:1;}
-.kpi-unit{font-size:14px;}
+.kpi-num{font-family:var(--num-font);font-variant-numeric:lining-nums tabular-nums;font-size:26px;font-weight:700;white-space:nowrap;color:var(--gold);line-height:1;}
+.kpi-unit{font-size:14px;margin-left:2px;}
 .kpi-label{font-size:10px;color:#666;margin-top:5px;letter-spacing:1px;}
 
 /* COMMON */
@@ -170,7 +171,7 @@ h1.hero-title em{color:var(--gold);font-style:normal;}
 .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:56px;}
 .why-card{background:#111;padding:44px 36px;display:flex;gap:24px;align-items:flex-start;transition:background 0.3s;}
 .why-card:hover{background:#161200;}
-.why-n{font-family:'Cormorant Garamond',serif;font-size:52px;font-weight:300;color:rgba(201,168,76,0.18);line-height:1;flex-shrink:0;transition:color 0.3s;}
+.why-n{font-family:var(--num-font);font-variant-numeric:lining-nums tabular-nums;font-size:42px;font-weight:400;color:rgba(201,168,76,0.18);line-height:1;flex-shrink:0;transition:color 0.3s;}
 .why-card:hover .why-n{color:rgba(201,168,76,0.45);}
 .why-t{font-family:'Noto Serif JP',serif;font-size:17px;font-weight:700;color:var(--gold2);margin-bottom:10px;}
 .why-b{font-size:13px;color:#888;line-height:1.9;}
@@ -216,7 +217,7 @@ h1.hero-title em{color:var(--gold);font-style:normal;}
 .srv-block-title{font-family:'Noto Serif JP',serif;font-size:26px;font-weight:700;}
 .srv-block-title span{display:block;font-size:12px;color:var(--gold);letter-spacing:2px;margin-bottom:6px;font-family:sans-serif;font-weight:400;}
 .price-tag{background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.3);padding:12px 24px;text-align:right;}
-.price-tag .p-main{font-size:20px;font-weight:700;color:var(--gold);line-height:1;}
+.price-tag .p-main{font-family:var(--num-font);font-variant-numeric:lining-nums tabular-nums;font-size:20px;font-weight:700;color:var(--gold);line-height:1;}
 .price-tag .p-sub{font-size:11px;color:#666;margin-top:4px;}
 .srv-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
 
@@ -228,10 +229,10 @@ h1.hero-title em{color:var(--gold);font-style:normal;}
 .home-pkg-title{font-family:'Noto Serif JP',serif;font-size:clamp(28px,4vw,44px);font-weight:700;line-height:1.3;margin-bottom:16px;text-align:center;}
 .home-pkg-title em{color:var(--gold);font-style:normal;}
 .home-pkg-desc{font-size:14px;color:#999;line-height:2;text-align:center;margin-bottom:56px;}
-.home-pkg-cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-bottom:40px;}
+.home-pkg-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:40px;}
 .home-pkg-card{background:#111;border:1px solid rgba(201,168,76,0.2);padding:44px 36px;position:relative;overflow:hidden;transition:border-color 0.35s,transform 0.35s;}
 .home-pkg-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold2));}
-.home-pkg-card:hover{border-color:var(--gold);transform:translateY(-4px);}
+.home-pkg-card:hover{border-color:var(--gold);}
 .home-pkg-card--featured{border-color:rgba(201,168,76,0.5);background:linear-gradient(145deg,#131000,#111);box-shadow:0 0 40px rgba(201,168,76,0.08);}
 .home-pkg-card-badge{display:inline-flex;align-items:center;background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.3);padding:4px 14px;font-size:10px;color:var(--gold);letter-spacing:2px;margin-bottom:12px;}
 .home-pkg-card-badge--best{background:rgba(201,168,76,0.2);border-color:var(--gold);position:relative;overflow:hidden;}
@@ -239,8 +240,8 @@ h1.hero-title em{color:var(--gold);font-style:normal;}
 @keyframes badgeShimmer{0%{left:-60%}60%{left:120%}100%{left:120%}}
 .home-pkg-card-includes{display:inline-flex;align-items:center;font-size:11px;color:var(--gold);background:rgba(201,168,76,0.08);border:1px solid rgba(201,168,76,0.2);padding:5px 12px;margin-bottom:12px;}
 .home-pkg-card-name{font-family:'Noto Serif JP',serif;font-size:20px;font-weight:700;margin-bottom:16px;}
-.home-pkg-card-price{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:600;color:var(--gold);line-height:1;margin-bottom:24px;}
-.home-pkg-card-price span{font-size:14px;color:#888;font-family:sans-serif;}
+.home-pkg-card-price{font-family:var(--num-font);font-variant-numeric:lining-nums tabular-nums;font-size:36px;font-weight:700;white-space:nowrap;color:var(--gold);line-height:1;margin-bottom:24px;}
+.home-pkg-card-price span{font-size:12px;font-weight:400;color:#888;font-family:sans-serif;margin-left:4px;}
 .home-pkg-card-list{list-style:none;border-top:1px solid rgba(201,168,76,0.15);padding-top:20px;display:flex;flex-direction:column;gap:11px;margin-bottom:20px;}
 .home-pkg-card-list li{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:#bbb;line-height:1.6;}
 .home-pkg-card-list li::before{content:'';width:6px;height:6px;background:var(--gold);border-radius:50%;margin-top:6px;flex-shrink:0;}
@@ -254,27 +255,44 @@ h1.hero-title em{color:var(--gold);font-style:normal;}
   .home-pkg-cards{grid-template-columns:1fr;}
 }
 
+#page-fade{position:fixed;inset:0;z-index:9500;background:#0A0A0A;opacity:0;pointer-events:none;display:flex;align-items:center;justify-content:center;}
+#page-fade span{width:min(240px,40vw);height:1px;background:linear-gradient(90deg,transparent,var(--gold2),transparent);transform:scaleX(0);}
+#page-fade.in{opacity:1;transition:opacity 0.22s ease;}
+#page-fade.in span{transform:scaleX(1);transition:transform 0.26s ease-out;}
+#page-fade.out{opacity:0;transition:opacity 0.32s ease;}
+#page-fade.out span{transform:scaleX(1);}
 /* PACKAGE SECTION */
+/* 769px以上：隣り合うカードの「バッジ・商品名・金額・内容・注意書き・ボタン」を同じ高さに揃える */
+@media(min-width:769px){
+  .home-pkg-cards,.pkg-grid{row-gap:0 !important;}
+  .home-pkg-card,.pkg-card{display:grid;grid-template-rows:subgrid;row-gap:0;justify-items:start;align-items:start;}
+  .home-pkg-card{grid-row:span 6;}
+  .pkg-card{grid-row:span 8;}
+  .home-pkg-card-list,.home-pkg-card-note,.pkg-divider,.pkg-list,.pkg-note,.pkg-cta{justify-self:stretch;}
+}
+@media(min-width:769px) and (max-width:1024px){
+  .home-pkg-card,.pkg-card{margin-bottom:24px;}
+}
 .pkg-section{padding:80px 48px;background:linear-gradient(180deg,#0D0D0D 0%,#100E00 50%,#0D0D0D 100%);}
-.pkg-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-top:48px;}
+.pkg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px;}
 .pkg-card{position:relative;background:#111;border:1px solid rgba(201,168,76,0.18);padding:44px 36px;overflow:hidden;transition:border-color 0.35s,transform 0.35s;}
 .pkg-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold2));}
-.pkg-card:hover{border-color:var(--gold);transform:translateY(-4px);}
+.pkg-card:hover{border-color:var(--gold);}
 .pkg-card.featured{border-color:rgba(201,168,76,0.45);background:linear-gradient(145deg,#131000,#111);}
 .pkg-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.3);padding:4px 14px;font-size:10px;color:var(--gold);letter-spacing:2px;margin-bottom:20px;}
 .pkg-badge.best{background:rgba(201,168,76,0.2);border-color:var(--gold);position:relative;overflow:hidden;}
 .pkg-badge.best::after{content:'';position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.5),transparent);animation:badgeShimmer 2.6s ease-in-out infinite;}
 .pkg-name{font-family:'Noto Serif JP',serif;font-size:22px;font-weight:700;margin-bottom:8px;}
 .pkg-price-wrap{margin:20px 0 28px;}
-.pkg-price{font-family:'Cormorant Garamond',serif;font-size:48px;font-weight:600;color:var(--gold);line-height:1;}
+.pkg-price{font-family:var(--num-font);font-variant-numeric:lining-nums tabular-nums;font-size:40px;font-weight:700;white-space:nowrap;color:var(--gold);line-height:1;}
 .pkg-price-sub{font-size:12px;color:#666;margin-top:6px;letter-spacing:1px;}
 .pkg-divider{width:100%;height:1px;background:rgba(201,168,76,0.15);margin-bottom:24px;}
 .pkg-list{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:28px;}
-.pkg-list li{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:#bbb;line-height:1.7;}
-.pkg-list li::before{content:'';width:6px;height:6px;background:var(--gold);border-radius:50%;margin-top:6px;flex-shrink:0;}
+.pkg-list li{position:relative;padding-left:16px;font-size:13px;color:#bbb;line-height:1.7;}
+.pkg-list li::before{content:'';position:absolute;left:0;top:8px;width:6px;height:6px;background:var(--gold);border-radius:50%;}
 .pkg-list li strong{color:var(--white);}
 .pkg-note{font-size:11px;color:#555;line-height:1.8;border-top:1px solid rgba(201,168,76,0.1);padding-top:16px;}
-.pkg-cta{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--black);padding:14px 28px;font-size:13px;font-weight:700;letter-spacing:1px;cursor:pointer;border:none;font-family:sans-serif;transition:all 0.3s;margin-top:8px;width:100%;justify-content:center;position:relative;overflow:hidden;isolation:isolate;}
+.pkg-cta{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--black);padding:14px 28px;font-size:13px;font-weight:700;letter-spacing:1px;cursor:pointer;border:none;font-family:sans-serif;transition:all 0.3s;margin-top:20px;width:100%;justify-content:center;position:relative;overflow:hidden;isolation:isolate;}
 .pkg-cta:hover{background:var(--gold2);}
 .pkg-includes{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--gold);background:rgba(201,168,76,0.08);border:1px solid rgba(201,168,76,0.2);padding:6px 14px;margin-bottom:16px;}
 @media(max-width:1024px){
@@ -332,6 +350,7 @@ body:hover #sui-cursor{opacity:1;}
 /* SCROLL CTA */
 #scroll-cta{position:fixed;bottom:100px;right:28px;z-index:7000;opacity:0;transform:translateY(20px);transition:opacity 0.4s ease,transform 0.4s ease;pointer-events:none;}
 #scroll-cta.visible{opacity:1;transform:translateY(0);pointer-events:auto;}
+#scroll-cta.tuck{opacity:0;pointer-events:none;}
 #scroll-cta button{background:var(--gold);color:var(--black);border:none;padding:13px 20px;font-size:12px;font-weight:700;font-family:sans-serif;cursor:pointer;letter-spacing:1px;display:flex;align-items:center;gap:8px;box-shadow:0 4px 20px rgba(201,168,76,0.4);transition:all 0.3s;}
 #scroll-cta button:hover{background:var(--gold2);transform:translateY(-2px);}
 #scroll-cta-label{font-size:10px;color:rgba(201,168,76,0.7);text-align:center;margin-top:6px;letter-spacing:2px;}
@@ -365,7 +384,8 @@ body:hover #sui-cursor{opacity:1;}
 .sim-btn.active{background:#1f1800;border-color:var(--gold);color:var(--gold);}
 .sim-btn:hover{border-color:rgba(201,168,76,0.5);color:#bbb;}
 .sim-result{margin-top:32px;padding:28px;background:#0d0d0d;border:1px solid rgba(201,168,76,0.15);text-align:center;}
-.sim-price{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,5vw,60px);color:var(--gold);font-weight:600;line-height:1;}
+.sim-price{font-family:var(--num-font);font-variant-numeric:lining-nums tabular-nums;font-size:clamp(34px,4.4vw,52px);color:var(--gold);font-weight:700;line-height:1.1;display:flex;justify-content:center;align-items:baseline;white-space:nowrap;}
+#sim-price-tilde{font-size:0.5em;margin-left:0.2em;}
 .sim-price-label{font-size:12px;color:#666;margin-top:6px;letter-spacing:1px;}
 .sim-note{font-size:11px;color:#555;margin-top:14px;line-height:1.7;}
 .sim-cta-row{display:flex;gap:12px;justify-content:center;margin-top:24px;flex-wrap:wrap;}
@@ -403,8 +423,8 @@ body:hover #sui-cursor{opacity:1;}
 .stat-card:hover .stat-num{transform:scale(1.08) translateY(-3px);text-shadow:0 0 18px rgba(240,201,106,0.45);}
 .stat-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 0.4s ease;}
 .stat-card:hover::after{transform:scaleX(1);}
-.stat-num{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,4.5vw,58px);font-weight:600;color:var(--gold);line-height:1;margin-bottom:8px;}
-.stat-unit{font-size:16px;color:var(--gold2);}
+.stat-num{font-family:var(--num-font);font-variant-numeric:lining-nums tabular-nums;font-size:clamp(34px,4vw,50px);font-weight:700;white-space:nowrap;color:var(--gold);line-height:1;margin-bottom:8px;}
+.stat-unit{font-size:16px;margin-left:3px;color:var(--gold2);}
 .stat-label{font-size:11px;color:#666;letter-spacing:2px;}
 
 /* TESTIMONIALS */
@@ -457,10 +477,6 @@ body:hover #sui-cursor{opacity:1;}
 .bounce-in.visible{opacity:1;transform:translateY(0);}
 
 /* FILM COUNTDOWN */
-#film-countdown{position:fixed;inset:0;z-index:9600;pointer-events:none;display:flex;align-items:center;justify-content:center;opacity:0;}
-#film-countdown canvas{position:absolute;inset:0;width:100%;height:100%;}
-#film-num{position:relative;z-index:1;font-family:'Courier New',Courier,monospace;font-size:clamp(120px,20vw,220px);font-weight:700;color:#fff;line-height:1;text-shadow:0 0 40px rgba(201,168,76,0.8);letter-spacing:-0.05em;font-variant-numeric:tabular-nums;}
-#film-scratch{position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent,transparent 3px,rgba(255,255,255,0.015) 3px,rgba(255,255,255,0.015) 4px);pointer-events:none;}
 
 /* CINESCOPE BARS */
 #cine-top,#cine-bottom{position:fixed;left:0;right:0;z-index:6000;pointer-events:none;transition:transform 0.6s cubic-bezier(0.4,0,0.2,1);}
@@ -513,13 +529,6 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
 .media-logo:hover{color:rgba(201,168,76,0.6);}
 
 /* VISITOR COUNTER */
-#visitor-bar{position:fixed;bottom:0;left:0;right:0;z-index:6999;background:rgba(13,13,13,0.95);backdrop-filter:blur(10px);border-top:1px solid rgba(201,168,76,0.12);padding:8px 24px;display:flex;align-items:center;gap:20px;transform:translateY(100%);transition:transform 0.5s ease;}
-#visitor-bar.show{transform:translateY(0);}
-.visitor-dot{width:7px;height:7px;background:#4ade80;border-radius:50%;animation:visitorPulse 2s infinite;}
-@keyframes visitorPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.5;transform:scale(1.3)}}
-.visitor-text{font-size:11px;color:#888;letter-spacing:1px;}
-.visitor-count{color:var(--gold);font-weight:700;}
-#visitor-close{margin-left:auto;background:none;border:none;color:#444;cursor:pointer;font-size:16px;padding:0 4px;}
 
 
 /* ANIMATIONS */
@@ -669,8 +678,6 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
   #exit-popup-box{padding:32px 20px;}
 
   /* 訪問者バー */
-  #visitor-bar{padding:6px 12px;flex-wrap:wrap;gap:8px;}
-  .visitor-text{font-size:10px;}
 }
 
 /* 小さいスマホ（375px以下） */
@@ -688,7 +695,7 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
   "@type": "LocalBusiness",
   "name": "株式会社粋（SUI）",
   "description": "動画制作・YouTube編集・WEB制作・アプリ開発をワンストップで。累計1,000本以上の実績。",
-  "url": "https://sui-creative.com",
+  "url": "https://naoya531saeki-boop.github.io/",
   "telephone": "080-7219-4567",
   "email": "suiincorporated0107@gmail.com",
   "address": {
@@ -820,7 +827,7 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
       お気軽にご連絡ください。
     </p>
     <div class="exit-popup-btns">
-      <a href="https://line.me/ti/p/9615727302" target="_blank" style="background:#06C755;color:#fff;border:none;">
+      <a href="https://line.me/ti/p/9615727302" target="_blank" rel="noopener noreferrer" style="background:#06C755;color:#fff;border:none;">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
         LINEで無料相談する
       </a>
@@ -834,12 +841,6 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
 </div>
 
 <!-- 訪問者バー -->
-<div id="visitor-bar">
-  <div class="visitor-dot"></div>
-  <span class="visitor-text">現在 <span class="visitor-count" id="visitor-num">3</span> 人が閲覧中</span>
-  <span class="visitor-text" style="margin-left:8px;">今月の相談件数：<span class="visitor-count" id="consult-num">12</span> 件</span>
-  <button id="visitor-close" onclick="document.getElementById('visitor-bar').classList.remove('show')">×</button>
-</div>
 
 <div id="spotlight"></div>
 <canvas id="global-fw-canvas"></canvas>
@@ -848,11 +849,6 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
 <div id="cine-top"></div>
 <div id="cine-bottom"></div>
 <!-- フィルムカウントダウン -->
-<div id="film-countdown">
-  <canvas id="film-cv"></canvas>
-  <div id="film-scratch"></div>
-  <div id="film-num">3</div>
-</div>
 <!-- マトリックスキャンバス -->
 <canvas id="matrix-canvas"></canvas>
 <!-- プログレスバー -->
@@ -873,7 +869,7 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
   <div id="chat-panel">
     <div id="chat-header">
       <div id="chat-header-title">SUIに相談する</div>
-      <div id="chat-header-sub">通常1〜2時間以内に返信</div>
+      <div id="chat-header-sub">通常1〜2営業日以内に返信</div>
     </div>
     <div id="chat-body">
       <div class="chat-q">どのようなご相談ですか？</div>
@@ -892,7 +888,7 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
   </button>
 </div>
 <!-- ページ遷移ワイプ -->
-<canvas id="transition-canvas" style="position:fixed;inset:0;z-index:9500;pointer-events:none;width:100%;height:100%;opacity:0;"></canvas>
+<div id="page-fade"><span></span></div>
 <!-- ══════════════ INTRO OVERLAY ══════════════ -->
 <div id="intro-overlay">
   <canvas id="intro-canvas"></canvas>
@@ -959,11 +955,11 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
     </div>
     <div class="hero-right">
       <div class="kpi">
-        <div class="kpi-num" style="font-size:22px;letter-spacing:-1px">¥10,000</div>
+        <div class="kpi-num">¥10,000</div>
         <div class="kpi-label">ショート動画 円/本〜</div>
       </div>
       <div class="kpi">
-        <div class="kpi-num" style="font-size:22px;letter-spacing:-1px">¥2,000</div>
+        <div class="kpi-num">¥2,000</div>
         <div class="kpi-label">YouTube編集 円/分〜</div>
       </div>
       <div class="kpi">
@@ -1051,6 +1047,7 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
 
         <div class="home-pkg-card">
           <div class="home-pkg-card-badge">YOUTUBE PLAN</div>
+          <div class="home-pkg-card-includes">企画・撮影・編集・分析　全て含む</div>
           <div class="home-pkg-card-name">YouTube運用パッケージ</div>
           <div class="home-pkg-card-price">¥250,000<span>/月（税別）</span></div>
           <ul class="home-pkg-card-list">
@@ -1088,7 +1085,8 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
 
         <div class="home-pkg-card home-pkg-card--featured">
           <div class="home-pkg-card-badge home-pkg-card-badge--best">★ BEST VALUE</div>
-          <div class="home-pkg-card-includes">YouTube運用パッケージ＋LINE構築パッケージ　全て含む</div>
+          <div class="home-pkg-card-includes">YouTube運用＋LINE構築　全て含む</div>
+          <div class="home-pkg-card-name">ALLパッケージ</div>
           <div class="home-pkg-card-price">¥650,000<span>/月（税別）</span></div>
           <ul class="home-pkg-card-list">
             <li>YouTube運用パッケージ　全て込み</li>
@@ -1134,8 +1132,8 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
         <div class="stat-label">累計制作本数</div>
       </div>
       <div class="stat-card reveal">
-        <div class="stat-num"><span class="count-up" data-target="88">0</span><span class="stat-unit">%</span></div>
-        <div class="stat-label">顧客満足度</div>
+        <div class="stat-num"><span class="count-up" data-target="5">0</span><span class="stat-unit">分野</span></div>
+        <div class="stat-label">対応サービス</div>
       </div>
       <div class="stat-card reveal">
         <div class="stat-num"><span class="count-up" data-target="20">0</span><span class="stat-unit">名</span></div>
@@ -1218,7 +1216,7 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
         <div class="sim-row" id="sim-options"></div>
       </div>
       <div class="sim-result">
-        <div class="sim-price"><span id="sim-price-yen">¥</span><span id="sim-price-val">10,000</span><span id="sim-price-tilde" style="font-size:20px;">〜</span></div>
+        <div class="sim-price"><span id="sim-price-yen">¥</span><span id="sim-price-val">10,000</span><span id="sim-price-tilde">〜</span></div>
         <div class="sim-price-label" id="sim-price-unit">（1本あたり・撮影・企画・編集込み）</div>
         <p class="sim-note">※ このシミュレーターはあくまでも目安です。<br>実際の料金は内容・工数により変動します。<strong style="color:var(--gold);">まずは無料相談をご利用ください。</strong></p>
         <div class="sim-cta-row">
@@ -1279,41 +1277,11 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
     </div>
   </section>
 
-  <!-- ★ ダッシュボード -->
-  <section class="dash-section">
-    <div class="sec-label reveal" style="text-align:center;margin-bottom:12px;">PERFORMANCE</div>
-    <h2 class="sec-title reveal" style="text-align:center;margin-bottom:8px;">SUIが生み出す成果</h2>
-    <p style="text-align:center;font-size:13px;color:#666;margin-bottom:0;" class="reveal">実際の制作・運用実績から算出した平均値です</p>
-    <div class="dash-grid">
-      <div class="dash-card reveal">
-        <div class="dash-card-label">SNS ENGAGEMENT RATE</div>
-        <div class="dash-card-val dash-count" data-val="312">0<span style="font-size:16px;">%UP</span></div>
-        <div class="dash-bar-wrap"><div class="dash-bar" data-width="78"></div></div>
-        <p style="font-size:11px;color:#555;margin-top:10px;">制作前と比較した平均エンゲージメント向上率</p>
-        <svg class="dash-sparkline" width="80" height="40" viewBox="0 0 80 40"><polyline points="0,35 15,28 30,20 45,24 60,10 80,5" fill="none" stroke="rgba(201,168,76,0.6)" stroke-width="1.5"/></svg>
-      </div>
-      <div class="dash-card reveal">
-        <div class="dash-card-label">CLIENT RETENTION</div>
-        <div class="dash-card-val dash-count" data-val="76">0<span style="font-size:16px;">%</span></div>
-        <div class="dash-bar-wrap"><div class="dash-bar" data-width="76"></div></div>
-        <p style="font-size:11px;color:#555;margin-top:10px;">リピート・継続発注率</p>
-        <svg class="dash-sparkline" width="80" height="40" viewBox="0 0 80 40"><polyline points="0,30 20,25 40,22 55,18 70,14 80,10" fill="none" stroke="rgba(201,168,76,0.6)" stroke-width="1.5"/></svg>
-      </div>
-      <div class="dash-card reveal">
-        <div class="dash-card-label">DELIVERY SPEED</div>
-        <div class="dash-card-val dash-count" data-val="3">0<span style="font-size:16px;">日〜</span></div>
-        <div class="dash-bar-wrap"><div class="dash-bar" data-width="92"></div></div>
-        <p style="font-size:11px;color:#555;margin-top:10px;">ショート動画の最短納品日数</p>
-        <svg class="dash-sparkline" width="80" height="40" viewBox="0 0 80 40"><polyline points="0,38 20,30 35,20 50,15 65,8 80,4" fill="none" stroke="rgba(201,168,76,0.6)" stroke-width="1.5"/></svg>
-      </div>
-    </div>
-  </section>
-
   <!-- ★ VOICE -->
   <section class="testimonials-section">
     <div class="sec-label reveal" style="text-align:center;margin-bottom:12px;">TESTIMONIALS</div>
     <h2 class="sec-title reveal" style="text-align:center;margin-bottom:12px;">VOICE</h2>
-    <p style="text-align:center;font-size:11px;color:#444;letter-spacing:2px;margin-bottom:32px;">※ イメージです</p>
+    <p style="text-align:center;font-size:12px;color:#999;letter-spacing:1px;margin-bottom:32px;">※ 掲載内容はイメージです</p>
     <div style="overflow:hidden;">
       <div class="testimonials-track">
         <div class="testi-card"><div class="testi-stars" style="color:var(--gold);">★★★★★</div><div class="testi-text">動画のクオリティが想像以上でした。テロップのセンスが良く、SNSでの反応も以前の3倍になりました。リピートしています。</div><div class="testi-name">飲食店 経営者</div><div class="testi-role">Instagram運用 / ショート動画</div></div>
@@ -1543,9 +1511,10 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
       <!-- YouTube運用パッケージ -->
       <div class="pkg-card reveal">
         <div class="pkg-badge">YOUTUBE PLAN</div>
+        <div class="pkg-includes">企画・撮影・編集・分析　全て含む</div>
         <div class="pkg-name">YouTube運用パッケージ</div>
         <div class="pkg-price-wrap">
-          <div class="pkg-price">¥250,000<span style="font-size:18px;color:#888;">/月</span></div>
+          <div class="pkg-price">¥250,000<span style="font-size:15px;font-weight:400;font-family:sans-serif;color:#888;margin-left:4px;">/月</span></div>
           <div class="pkg-price-sub">税別 ／ 制作本数・完成尺により変動あり</div>
         </div>
         <div class="pkg-divider"></div>
@@ -1575,7 +1544,7 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
         <div class="pkg-includes">YouTube運用パッケージ　全て含む</div>
         <div class="pkg-name">LINE構築パッケージ</div>
         <div class="pkg-price-wrap">
-          <div class="pkg-price">¥400,000<span style="font-size:18px;color:#888;">/月</span></div>
+          <div class="pkg-price">¥400,000<span style="font-size:15px;font-weight:400;font-family:sans-serif;color:#888;margin-left:4px;">/月</span></div>
           <div class="pkg-price-sub">税別 ／ 工数により変動あり</div>
         </div>
         <div class="pkg-divider"></div>
@@ -1598,10 +1567,10 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
       <!-- ALLパッケージ -->
       <div class="pkg-card featured reveal">
         <div class="pkg-badge best">★ BEST VALUE</div>
-        <div class="pkg-includes">YouTube運用パッケージ＋LINE構築パッケージ　全て含む</div>
+        <div class="pkg-includes">YouTube運用＋LINE構築　全て含む</div>
         <div class="pkg-name">ALLパッケージ</div>
         <div class="pkg-price-wrap">
-          <div class="pkg-price">¥650,000<span style="font-size:18px;color:#888;">/月</span></div>
+          <div class="pkg-price">¥650,000<span style="font-size:15px;font-weight:400;font-family:sans-serif;color:#888;margin-left:4px;">/月</span></div>
           <div class="pkg-price-sub">税別 ／ 最もお得なフルサポートプラン</div>
         </div>
         <div class="pkg-divider"></div>
@@ -1636,8 +1605,8 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
         <div class="stat-label">累計制作本数</div>
       </div>
       <div class="stat-card reveal">
-        <div class="stat-num"><span class="count-up" data-target="88">0</span><span class="stat-unit">%</span></div>
-        <div class="stat-label">顧客満足度</div>
+        <div class="stat-num"><span class="count-up" data-target="5">0</span><span class="stat-unit">分野</span></div>
+        <div class="stat-label">対応サービス</div>
       </div>
       <div class="stat-card reveal">
         <div class="stat-num"><span class="count-up" data-target="20">0</span><span class="stat-unit">名</span></div>
@@ -1654,7 +1623,7 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
   <section class="testimonials-section">
     <div class="sec-label reveal" style="text-align:center;margin-bottom:12px;">TESTIMONIALS</div>
     <h2 class="sec-title reveal" style="text-align:center;margin-bottom:12px;">VOICE</h2>
-    <p style="text-align:center;font-size:11px;color:#444;letter-spacing:2px;margin-bottom:32px;">※ イメージです</p>
+    <p style="text-align:center;font-size:12px;color:#999;letter-spacing:1px;margin-bottom:32px;">※ 掲載内容はイメージです</p>
     <div style="overflow:hidden;">
       <div class="testimonials-track">
         <div class="testi-card"><div class="testi-stars" style="color:var(--gold);">★★★★★</div><div class="testi-text">動画のクオリティが想像以上でした。テロップのセンスが良く、SNSでの反応も以前の3倍になりました。リピートしています。</div><div class="testi-name">飲食店 経営者</div><div class="testi-role">Instagram運用 / ショート動画</div></div>
@@ -1710,7 +1679,7 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
         <div style="font-family:'Noto Serif JP',serif;font-size:22px;font-weight:700;margin-bottom:8px;">ポートフォリオ</div>
         <div style="font-size:13px;color:#888;line-height:1.8;">動画制作ディレクターの詳細な制作実績はforiioにて公開中。<br>過去の編集作品・演出スタイルをご確認いただけます。</div>
       </div>
-      <a href="https://www.foriio.com/tetsu-s2020" target="_blank" style="background:var(--gold);color:var(--black);padding:14px 32px;font-size:14px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;transition:all 0.3s;" onmouseover="this.style.background='#F0C96A'" onmouseout="this.style.background='#C9A84C'">
+      <a href="https://www.foriio.com/tetsu-s2020" target="_blank" rel="noopener noreferrer" style="background:var(--gold);color:var(--black);padding:14px 32px;font-size:14px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;transition:all 0.3s;" onmouseover="this.style.background='#F0C96A'" onmouseout="this.style.background='#C9A84C'">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="1"/><path d="M8 21h8M12 17v4"/><polygon points="10 8 16 11 10 14 10 8"/></svg> foriioで見る →
       </a>
     </div>
@@ -1777,7 +1746,7 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
 
     <div class="reveal" style="background:rgba(201,168,76,0.05);border:1px dashed rgba(201,168,76,0.3);padding:28px;text-align:center;margin-top:2px;">
       <div style="font-size:13px;color:#666;line-height:1.9;">
-        ※ 実績は順次追加予定です。詳細な制作実績は<a href="https://www.foriio.com/tetsu-s2020" target="_blank" style="color:var(--gold);text-decoration:none;">foriio</a>にてご確認いただけます。<br>
+        ※ 実績は順次追加予定です。詳細な制作実績は<a href="https://www.foriio.com/tetsu-s2020" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:none;">foriio</a>にてご確認いただけます。<br>
         納品済み案件のご紹介も可能です。お気軽にお問い合わせください。
       </div>
     </div>
@@ -1830,7 +1799,7 @@ body.cine-mode #cine-bottom{transform:translateY(0);}
           <canvas class="line-canvas" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;"></canvas>
           <div style="position:relative;z-index:1;">
             <p>LINEが一番お返事が早いです！</p>
-            <a href="https://line.me/ti/p/9615727302" target="_blank"><svg style="width:14px;height:14px;flex-shrink:0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> LINEで相談する（LINE ID: 9615727302）</a>
+            <a href="https://line.me/ti/p/9615727302" target="_blank" rel="noopener noreferrer"><svg style="width:14px;height:14px;flex-shrink:0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> LINEで相談する（LINE ID: 9615727302）</a>
           </div>
         </div>
       </div>
@@ -1927,220 +1896,24 @@ function fireSubmitCelebration(){
 
 
 /* =====================================================
-   PAGE TRANSITION v2（泡＋流れ星）
-   金・銀・白・薄黄・薄黒・薄金・薄銀 7色
+   PAGE TRANSITION（短い暗転＋金の細いライン）
    ===================================================== */
 var PageTransition=(function(){
-  var cv=document.getElementById('transition-canvas');
-  var ctx=cv?cv.getContext('2d'):null;
-  var W=0,H=0,pts=[],stars=[],raf=null,phase=0;
-  var callback=null,elapsed=0,lastT2=0;
-
-  // 7カラーパレット
-  var COLS={
-    gold:    function(){return [235+rnd(20), 190+rnd(25),  60+rnd(30)];},  // ゴールド
-    silver:  function(){return [200+rnd(30), 205+rnd(30), 215+rnd(20)];},  // シルバー
-    white:   function(){return [235+rnd(20), 238+rnd(17), 245+rnd(10)];},  // 白
-    lyellow: function(){return [250+rnd(5),  240+rnd(15), 160+rnd(40)];},  // 薄黄
-    lblack:  function(){return [ 30+rnd(20),  28+rnd(18),  18+rnd(12)];},  // 薄黒（暗い金）
-    lgold:   function(){return [220+rnd(20), 185+rnd(20), 120+rnd(30)];},  // 薄金
-    lsilver: function(){return [180+rnd(30), 185+rnd(30), 195+rnd(25)];}   // 薄銀
-  };
-  var COL_KEYS=Object.keys(COLS);
-  function rnd(n){return Math.floor(Math.random()*n);}
-  function randCol(){return COLS[COL_KEYS[Math.floor(Math.random()*COL_KEYS.length)]]();}
-  // 重み付き：金・白・薄金を多めに
-  function weightedCol(){
-    var r=Math.random();
-    if(r<0.28)return COLS.gold();
-    if(r<0.46)return COLS.white();
-    if(r<0.60)return COLS.lgold();
-    if(r<0.72)return COLS.silver();
-    if(r<0.82)return COLS.lyellow();
-    if(r<0.91)return COLS.lsilver();
-    return COLS.lblack();
-  }
-
-  function resize(){
-    if(!cv)return;
-    W=cv.width=window.innerWidth;
-    H=cv.height=window.innerHeight;
-  }
-
-  /* ── 泡スポーン ── */
-  function spawnBubbles(){
-    pts=[];
-    var n=110+Math.floor(Math.random()*50);
-    for(var i=0;i<n;i++){
-      var col=weightedCol();
-      var maxR=Math.random()*20+6;
-      pts.push({
-        x:Math.random()*W, y:Math.random()*H,
-        vx:(Math.random()-0.5)*5,
-        vy:(Math.random()-0.5)*5-(Math.random()*1.2),
-        r:maxR*0.2, maxR:maxR,
-        op:0, growing:true,
-        growSpeed:Math.random()*0.07+0.03,
-        fadeSpeed:Math.random()*0.03+0.012,
-        col:col,
-        delay:Math.random()*0.22
-      });
-    }
-  }
-
-  /* ── 流れ星スポーン ── */
-  function spawnStars(){
-    stars=[];
-    // 画面全体を埋める本数：対角線を分割するイメージ
-    var n=55+Math.floor(Math.random()*25);
-    for(var i=0;i<n;i++){
-      // 4辺からランダムに飛んでくる
-      var side=Math.floor(Math.random()*4);
-      var sx,sy,angle;
-      if(side===0){sx=Math.random()*W;sy=-10;angle=Math.PI*0.5+(Math.random()-0.5)*1.0;}
-      else if(side===1){sx=Math.random()*W;sy=H+10;angle=-Math.PI*0.5+(Math.random()-0.5)*1.0;}
-      else if(side===2){sx=-10;sy=Math.random()*H;angle=(Math.random()-0.5)*1.0;}
-      else{sx=W+10;sy=Math.random()*H;angle=Math.PI+(Math.random()-0.5)*1.0;}
-      // 速度：0.4秒でだいたい画面を横断できる量（px/s）
-      var spd=(W+H)*0.5*(1.8+Math.random()*1.4);
-      var col=weightedCol();
-      var len=80+Math.random()*160; // 固定px長（大きめ）
-      stars.push({
-        x:sx, y:sy,
-        vx:Math.cos(angle)*spd,
-        vy:Math.sin(angle)*spd,
-        len:len,
-        op:0, fadeIn:true,
-        life:0,
-        maxLife:999, // 寿命は画面外に出た時点で削除
-        col:col,
-        lw:Math.random()*2.2+0.8,
-        delay:Math.random()*0.30
-      });
-    }
-  }
-
-  function draw(t){
-    if(!ctx)return;
-    if(!lastT2)lastT2=t;
-    var dt=Math.min((t-lastT2)/1000,0.05);lastT2=t;
-    elapsed+=dt;
-    ctx.clearRect(0,0,W,H);
-
-    var anyAlive=false;
-
-    /* ── 泡描画 ── */
-    for(var i=0;i<pts.length;i++){
-      var p=pts[i];
-      if(elapsed<p.delay)continue;
-      var localT=elapsed-p.delay;
-
-      if(phase===1||phase===2){
-        if(p.growing){
-          p.r=Math.min(p.r+p.maxR*p.growSpeed*7*dt, p.maxR);
-          p.op=Math.min(p.op+p.growSpeed*5.5, 0.88);
-          if(p.r>=p.maxR*0.97)p.growing=false;
-        }
-      }
-      if(phase===3){
-        p.x+=p.vx*dt*38;
-        p.y+=p.vy*dt*38;
-        p.op=Math.max(p.op-p.fadeSpeed*1.4, 0);
-        p.r=Math.max(p.r-p.maxR*0.035, 0.5);
-      }
-
-      if(p.op>0.01){
-        anyAlive=true;
-        var gr=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);
-        gr.addColorStop(0,'rgba('+p.col[0]+','+p.col[1]+','+p.col[2]+','+p.op+')');
-        gr.addColorStop(0.55,'rgba('+p.col[0]+','+p.col[1]+','+p.col[2]+','+(p.op*0.45)+')');
-        gr.addColorStop(1,'rgba('+p.col[0]+','+p.col[1]+','+p.col[2]+',0)');
-        ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
-        ctx.fillStyle=gr;ctx.fill();
-      }
-    }
-
-    /* ── 流れ星描画 ── */
-    for(var si=stars.length-1;si>=0;si--){
-      var s=stars[si];
-      if(elapsed<s.delay)continue;
-      s.life++;
-      s.x+=s.vx*dt;
-      s.y+=s.vy*dt;
-
-      if(s.fadeIn){
-        s.op=Math.min(s.op+0.09, 0.95);
-        if(s.op>=0.95)s.fadeIn=false;
-      }
-      if(phase===3){
-        s.op=Math.max(s.op-0.04, 0);
-      }
-      // 先端が画面の外に完全に出たら削除
-      if(s.op<=0||(s.x<-s.len-50&&s.vx<0)||(s.x>W+s.len+50&&s.vx>0)||(s.y<-s.len-50&&s.vy<0)||(s.y>H+s.len+50&&s.vy>0)){
-        stars.splice(si,1);continue;
-      }
-
-      anyAlive=true;
-      var speed=Math.sqrt(s.vx*s.vx+s.vy*s.vy);
-      var nx=s.vx/speed, ny=s.vy/speed;
-      var tx=s.x-nx*s.len, ty=s.y-ny*s.len;
-
-      var stg=ctx.createLinearGradient(tx,ty,s.x,s.y);
-      stg.addColorStop(0,'rgba('+s.col[0]+','+s.col[1]+','+s.col[2]+',0)');
-      stg.addColorStop(0.4,'rgba('+s.col[0]+','+s.col[1]+','+s.col[2]+','+(s.op*0.5)+')');
-      stg.addColorStop(1,'rgba('+s.col[0]+','+s.col[1]+','+s.col[2]+','+s.op+')');
-      ctx.beginPath();ctx.moveTo(tx,ty);ctx.lineTo(s.x,s.y);
-      ctx.strokeStyle=stg;ctx.lineWidth=s.lw;ctx.stroke();
-
-      // 先端グロー
-      var halo=ctx.createRadialGradient(s.x,s.y,0,s.x,s.y,s.lw*3);
-      halo.addColorStop(0,'rgba('+s.col[0]+','+s.col[1]+','+s.col[2]+','+s.op+')');
-      halo.addColorStop(1,'rgba('+s.col[0]+','+s.col[1]+','+s.col[2]+',0)');
-      ctx.beginPath();ctx.arc(s.x,s.y,s.lw*3,0,Math.PI*2);
-      ctx.fillStyle=halo;ctx.fill();
-    }
-
-    /* ── フェーズ進行 ── */
-    if(phase===1 && elapsed>0.30){
-      phase=2;
-      if(callback){callback();callback=null;}
-    }
-    if(phase===2 && elapsed>0.50){
-      phase=3;
-    }
-    if(phase===3 && !anyAlive){
-      phase=0;
-      cv.style.opacity='0';
-      if(raf){cancelAnimationFrame(raf);raf=null;}
-      return;
-    }
-
-    raf=requestAnimationFrame(draw);
-  }
-
+  var el=document.getElementById('page-fade'),busy=false,next=null;
   function run(cb){
-    if(!cv||!ctx){cb();return;}
-    if(typeof FilmCountdown!=='undefined'){
-      FilmCountdown.show(function(){
-        resize();callback=cb;
-        phase=1;elapsed=0;lastT2=0;
-        spawnBubbles();spawnStars();
-        cv.style.opacity='1';
-        if(raf)cancelAnimationFrame(raf);
-        raf=requestAnimationFrame(draw);
-      });
-      return;
-    }
-    resize();
-    callback=cb;
-    phase=1;elapsed=0;lastT2=0;
-    spawnBubbles();spawnStars();
-    cv.style.opacity='1';
-    if(raf)cancelAnimationFrame(raf);
-    raf=requestAnimationFrame(draw);
+    if(!el||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){cb();return;}
+    next=cb;               // 連打されたら最後に押したページを開く
+    if(busy)return;
+    busy=true;
+    el.className='in';
+    setTimeout(function(){
+      var f=next;next=null;
+      try{f();}finally{
+        el.className='out';
+        setTimeout(function(){el.className='';busy=false;if(next)run(next);},320);
+      }
+    },260);
   }
-
-  window.addEventListener('resize',resize);
   return{run:run};
 })();
 
@@ -2517,6 +2290,14 @@ function handleSubmit(){
    ===================================================== */
 (function(){
   var cta=document.getElementById('scroll-cta');
+  if(cta&&'IntersectionObserver' in window){
+    var seen=new Set();
+    var tuckObs=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting)seen.add(e.target);else seen.delete(e.target);});
+      cta.classList.toggle('tuck',seen.size>0);
+    });
+    document.querySelectorAll('.pkg-cta').forEach(function(b){tuckObs.observe(b);});
+  }
   var bar=document.getElementById('progress-bar');
   window.addEventListener('scroll',function(){
     var scrolled=window.scrollY;
@@ -2550,9 +2331,9 @@ function initCountUp(){
         var p=Math.min((now-start)/duration,1);
         // easeOut
         var ease=1-Math.pow(1-p,3);
-        el.textContent=Math.floor(ease*target);
+        el.textContent=Math.floor(ease*target).toLocaleString('ja-JP');
         if(p<1)requestAnimationFrame(tick);
-        else el.textContent=target;
+        else el.textContent=target.toLocaleString('ja-JP');
       })(start);
       obs.unobserve(el);
     });
@@ -2609,7 +2390,7 @@ function resetChat(){
     ["video","▶","動画制作について"],
     ["web","◎","WEB・アプリ開発について"],
     ["sns","◈","SNS運用について"],
-    ["price","￥","料金・見積もりを聞きたい"],
+    ["price","¥","料金・見積もりを聞きたい"],
     ["other","→","その他のご相談"]
   ];
   var qDiv=document.createElement("div");
@@ -3010,64 +2791,6 @@ function toggleFaq(qEl) {
    MOBILE NAVIGATION
    ===================================================== */
 /* =====================================================
-   FILM COUNTDOWN
-   ===================================================== */
-var FilmCountdown=(function(){
-  var overlay=document.getElementById("film-countdown");
-  var numEl=document.getElementById("film-num");
-  var cv=document.getElementById("film-cv");
-  var ctx=cv?cv.getContext("2d"):null;
-  var W=0,H=0,grainRaf=null;
-  function resize(){if(!cv)return;W=cv.width=window.innerWidth;H=cv.height=window.innerHeight;}
-  function drawGrain(){
-    if(!ctx||!overlay||overlay.style.opacity==="0")return;
-    ctx.clearRect(0,0,W,H);
-    for(var i=0;i<800;i++){
-      var x=Math.random()*W,y=Math.random()*H,r=Math.random()*1.5,a=Math.random()*0.35;
-      ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);
-      ctx.fillStyle="rgba(255,255,255,"+a+")";ctx.fill();
-    }
-    if(Math.random()<0.15){
-      ctx.beginPath();
-      var sx=Math.random()*W;
-      ctx.moveTo(sx,0);ctx.lineTo(sx+Math.random()*10-5,H);
-      ctx.strokeStyle="rgba(255,255,255,"+(Math.random()*0.15)+")";
-      ctx.lineWidth=Math.random()*1.5;ctx.stroke();
-    }
-    ctx.strokeStyle="rgba(255,255,255,0.06)";ctx.lineWidth=8;
-    ctx.strokeRect(20,20,W-40,H-40);
-    grainRaf=requestAnimationFrame(drawGrain);
-  }
-  function show(cb){
-    if(!overlay||!numEl)return setTimeout(cb,50);
-    resize();
-    overlay.style.opacity="1";overlay.style.display="flex";
-    document.body.classList.add("cine-mode");
-    grainRaf=requestAnimationFrame(drawGrain);
-    var n=3;numEl.textContent=n;
-    var tick=setInterval(function(){
-      n--;
-      if(n<=0){
-        clearInterval(tick);cb();
-        overlay.style.transition="opacity 0.25s ease";
-        overlay.style.opacity="0";
-        setTimeout(function(){
-          overlay.style.display="none";overlay.style.transition="";
-          document.body.classList.remove("cine-mode");
-          if(grainRaf)cancelAnimationFrame(grainRaf);
-        },260);return;
-      }
-      numEl.textContent=n;
-      numEl.style.opacity="0.2";
-      setTimeout(function(){numEl.style.opacity="1";},60);
-    },350);
-  }
-  window.addEventListener("resize",resize);
-  return{show:show};
-})();
-
-
-/* =====================================================
    MATRIX RAIN
    ===================================================== */
 (function(){
@@ -3115,56 +2838,6 @@ var FilmCountdown=(function(){
 
 
 /* =====================================================
-   DASHBOARD BARS
-   ===================================================== */
-(function(){
-  function animateDash(section){
-    section.querySelectorAll(".dash-bar").forEach(function(bar){
-      bar.style.width=(bar.dataset.width||"0")+"%";
-    });
-    section.querySelectorAll(".dash-count").forEach(function(el){
-      if(el._anim)return;
-      el._anim=true;
-      var target=parseInt(el.dataset.val);
-      var unit=el.innerHTML.replace(/^[0-9]+/,"");
-      var t0=performance.now(),dur=1600;
-      (function tick(now){
-        var p=Math.min((now-t0)/dur,1);
-        var ease=1-Math.pow(1-p,3);
-        el.innerHTML=Math.floor(ease*target)+unit;
-        if(p<1)requestAnimationFrame(tick);
-        else el.innerHTML=target+unit;
-      })(t0);
-    });
-    // スパークライン（折れ線グラフ）が左から右へ描かれる演出
-    section.querySelectorAll(".dash-sparkline polyline").forEach(function(line,i){
-      if(line._drawn)return;line._drawn=true;
-      var len=line.getTotalLength?line.getTotalLength():200;
-      line.style.strokeDasharray=len;
-      line.style.strokeDashoffset=len;
-      line.style.transition='stroke-dashoffset 1.3s ease-out';
-      line.style.transitionDelay=(i*0.15)+'s';
-      requestAnimationFrame(function(){
-        requestAnimationFrame(function(){line.style.strokeDashoffset='0';});
-      });
-    });
-  }
-  window.addEventListener("load",function(){
-    var sec=document.querySelector(".dash-section");
-    if(!sec)return;
-    var obs=new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(!e.isIntersecting)return;
-        animateDash(sec);
-        obs.disconnect();
-      });
-    },{threshold:0.2});
-    obs.observe(sec);
-  });
-})();
-
-
-/* =====================================================
    EXIT INTENT POPUP
    ===================================================== */
 (function(){
@@ -3188,28 +2861,6 @@ var FilmCountdown=(function(){
     var pop=document.getElementById("exit-popup");
     if(pop)pop.addEventListener("click",function(e){if(e.target===pop)window.closeExitPopup();});
   });
-})();
-
-
-/* =====================================================
-   VISITOR COUNTER
-   ===================================================== */
-(function(){
-  var bar=document.getElementById("visitor-bar");
-  if(!bar)return;
-  setTimeout(function(){bar.classList.add("show");},8000);
-  var numEl=document.getElementById("visitor-num");
-  var cEl=document.getElementById("consult-num");
-  var bv=2+Math.floor(Math.random()*4);
-  var bc=10+Math.floor(Math.random()*8);
-  if(numEl)numEl.textContent=bv;
-  if(cEl)cEl.textContent=bc;
-  setInterval(function(){
-    if(numEl&&Math.random()<0.3){
-      var d=Math.random()<0.5?1:-1;
-      numEl.textContent=Math.max(1,Math.min(9,parseInt(numEl.textContent)+d));
-    }
-  },8000);
 })();
 
 
